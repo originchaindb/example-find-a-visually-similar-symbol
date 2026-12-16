@@ -1,0 +1,26 @@
+[
+  [
+    {
+      "id": "Back",
+      "shape": "Arrow"
+    },
+    {
+      "id": "Go",
+      "shape": "Arrow"
+    },
+    {
+      "id": "Halt",
+      "shape": "Square"
+    }
+  ],
+  [
+    {
+      "id": "Back",
+      "direction": "Left"
+    },
+    {
+      "id": "Go",
+      "direction": "Right"
+    }
+  ]
+]
