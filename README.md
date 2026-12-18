@@ -1,6 +1,6 @@
 # Find a visually similar symbol
 
-**Sign design** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3503) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#find-a-visually-similar-symbol)
+**Sign design** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3503)
 
 **What can go wrong with a similar icon?** A designer needs a right arrow for a menu. Image similarity can retrieve both arrows even though they tell a person to go different ways.
 
